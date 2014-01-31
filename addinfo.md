@@ -6,4 +6,4 @@ This is a rather simple command, we specify the forward file that has been modif
 
      $ pairfq addinfo -i s_1_2_sample_500k.fq -o s_1_2_sample_500k_pair.fq -p 2
 
-These two corrected files can now be safely interleaved or used in assembly/mapping without any ambiguity. 
+These two corrected files can now be safely be interleaved or used in assembly/mapping without any ambiguity. 
