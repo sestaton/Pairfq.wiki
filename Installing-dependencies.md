@@ -6,11 +6,11 @@ On Ubuntu:
 
 On Fedora:
 
-   sudo yum install db4 db4-devel
+    sudo yum install db4 db4-devel
 
 On Mac OS X you can use homebrew:
 
-  brew install berkeley-db
+   brew install berkeley-db
 
 Or, you may have to install from source on Mac. To do so, download [BerkeleyDB 5](http://www.oracle.com/technetwork/database/database-technologies/berkeleydb/downloads/index-082944.html) and try these commands:
 
