@@ -5,6 +5,7 @@ The most common usage of Pairfq would be the `makepairs` function for pairing re
   - [Pairing reads with `pairfq makepairs`](https://github.com/sestaton/Pairfq/wiki/makepairs)
   - [Interleaving paired reads with `pairfq joinpairs`](https://github.com/sestaton/Pairfq/wiki/joinpairs)
   - [Splitting interleaved reads into separate files `pairfq splitpairs`](https://github.com/sestaton/Pairfq/wiki/splitpairs)
+  - [Installing dependencies](https://github.com/sestaton/Pairfq/wiki/Installing-dependencies)
 
 **USAGE**
 
