@@ -50,7 +50,7 @@ Specifying the method with no arguments will print the usage for that method. Fo
         -idx|index        :       Construct an index for limiting memory usage.
                                   NB: This may result in long run times for a large number of sequences. 
         -c|compress       :       Compress the output files. Options are 'gzip' or 'bzip2' (Default: No).
-        -s|stats          :       Print pairing information to STDOUT (Default: No).
+        -s|stats          :       Print statistics on the pairing results to STDOUT (Default: No).
         -h|help           :       Print a usage statement.
         -m|man            :       Print the full documentation.
 
