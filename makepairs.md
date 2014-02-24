@@ -22,7 +22,7 @@ These figures should be taken with caution, as they will vary depending on the m
 
 Adding the `--stats` option (with or without the `--index` option) will print some useful information about the pairing results.
 
-    $ pairfq makepairs -f s_1_1_trimmed.fq -r s_1_2_trimmed.fq -fp s_1_1_trimmed_p.fq rp s_1_2_trimmed_p.fq -fs s_1_1_trimmed_s.fq -rs s_1_2_trimmed_s.fq --stats
+    $ pairfq makepairs -f s_1_1_trimmed.fq -r s_1_2_trimmed.fq -fp s_1_1_trimmed_p.fq -rp s_1_2_trimmed_p.fq -fs s_1_1_trimmed_s.fq -rs s_1_2_trimmed_s.fq --stats
     ========= pairfq version : 0.09 (completion time: Thu Feb 20 11:11:12 EST 2014)
     Total forward reads (s_1_1_trimmed.fq)                   :   10722606
     Total reverse reads (s_1_2_trimmed.fq)                   :   10852237
