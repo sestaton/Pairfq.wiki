@@ -19,3 +19,23 @@ Below are some rough benchmarks (with and without the `--index`) for `pairfq mak
     pairfq makepairs ... --index                    153m41.029s     15m
 
 These figures should be taken with caution, as they will vary depending on the machine and obviously, the amount of data being processed. It should be noted that given FASTA data, the above commands will use much less memory (and be faster).
+
+Adding the `--stats` option (with or without the `--index` option) will print some useful information about the pairing results.
+
+    $ pairfq makepairs -f s_1_1_trimmed.fq \
+        -r s_1_2_trimmed.fq \
+        -fp s_1_1_trimmed_p.fq \
+        -rp s_1_2_trimmed_p.fq \
+        -fs s_1_1_trimmed_s.fq \
+        -rs s_1_2_trimmed_s.fq \
+        --stats
+    ========= pairfq version : 0.09 (completion time: Thu Feb 20 11:11:12 EST 2014)
+    Total forward reads (s_1_1_trimmed.fq)                   :   10722606
+    Total reverse reads (s_1_2_trimmed.fq)                   :   10852237
+    Total forward paired reads (s_1_1_trimmed_p.fq)          :   10529423
+    Total reverse paired reads (s_1_2_trimmed_p.fq)          :   10529423
+    Total forward unpaired reads (s_1_1_trimmed_s.fq)        :     193183
+    Total reverse unpaired reads (s_1_2_trimmed_s.fq)        :     322814
+    
+    Total paired reads                                       :   21058846
+    Total unpaired reads                                     :     515997
