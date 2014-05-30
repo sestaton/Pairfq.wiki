@@ -15,9 +15,9 @@ The last argument, `--index`, is optional and specifies that an index will be co
 Below are some rough benchmarks (with and without the `--index`) for `pairfq makepairs` using a FASTQ file of 10.7 million forward reads and a FASTQ file of 10.8 million reverse reads.
 
     Command                                         Time (real)    RAM (RSS)
-    pairfq_lite.pl makepairs ...                    12m22.753s      4.3G
-    pairfq makepairs ...                            12m5.763s       4.3G
-    pairfq makepairs ... --index                    153m41.029s     15m
+    pairfq_lite.pl makepairs ...                         
+    pairfq makepairs ...                            9m32.055s       4.3G
+    pairfq makepairs ... --index                         13m
 
 These figures should be taken with caution, as they will vary depending on the machine and obviously, the amount of data being processed. It should be noted that given FASTA data, the above commands will use much less memory (and be faster).
 
