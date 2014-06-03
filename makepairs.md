@@ -25,12 +25,12 @@ Adding the `--stats` option (with or without the `--index` option) will print so
 
     $ pairfq makepairs -f s_1_1_trimmed.fq -r s_1_2_trimmed.fq -fp s_1_1_trimmed_p.fq -rp s_1_2_trimmed_p.fq -fs s_1_1_trimmed_s.fq -rs s_1_2_trimmed_s.fq --stats
     ========= pairfq version : 0.12 (completion time: Mon Jun  2 20:15:18 EDT 2014)
-    Total forward reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info.fastq)                   :   10722606
-    Total reverse reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info.fastq)                   :   10852237
-    Total forward paired reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info_p.fastq)          :   10529423
-    Total reverse paired reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info_p.fastq)          :   10529423
-    Total forward unpaired reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info_s.fastq)        :     193183
-    Total reverse unpaired reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info_s.fastq)        :     322814
+    Total forward reads (s_1_1_trimmed.fq)                   :   10722606
+    Total reverse reads (s_1_2_trimmed.fq)                   :   10852237
+    Total forward paired reads (s_1_1_trimmed_p.fq)          :   10529423
+    Total reverse paired reads (s_1_2_trimmed_p.fq)          :   10529423
+    Total forward unpaired reads (s_1_1_trimmed_s.fq)        :     193183
+    Total reverse unpaired reads (s_1_2_trimmed_s.fq)        :     322814
     
-    Total paired reads                                                                    :   21058846
-    Total unpaired reads                                                                  :     515997
+    Total paired reads                                       :   21058846
+    Total unpaired reads                                     :     515997
