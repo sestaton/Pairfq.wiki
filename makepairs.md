@@ -17,20 +17,20 @@ Below are some rough benchmarks (with and without the `--index`) for `pairfq mak
     Command                                         Time (real)    RAM (RSS)
     pairfq_lite.pl makepairs ...                    10m49.513s     4.3G      
     pairfq makepairs ...                            9m32.055s      4.3G
-    pairfq makepairs ... --index                                   12m
+    pairfq makepairs ... --index                    1887m1.052s    12m
 
 These figures should be taken with caution, as they will vary depending on the machine and obviously, the amount of data being processed. It should be noted that given FASTA data, the above commands will use much less memory (and be faster).
 
 Adding the `--stats` option (with or without the `--index` option) will print some useful information about the pairing results.
 
     $ pairfq makepairs -f s_1_1_trimmed.fq -r s_1_2_trimmed.fq -fp s_1_1_trimmed_p.fq -rp s_1_2_trimmed_p.fq -fs s_1_1_trimmed_s.fq -rs s_1_2_trimmed_s.fq --stats
-    ========= pairfq version : 0.09 (completion time: Thu Feb 20 11:11:12 EST 2014)
-    Total forward reads (s_1_1_trimmed.fq)                   :   10722606
-    Total reverse reads (s_1_2_trimmed.fq)                   :   10852237
-    Total forward paired reads (s_1_1_trimmed_p.fq)          :   10529423
-    Total reverse paired reads (s_1_2_trimmed_p.fq)          :   10529423
-    Total forward unpaired reads (s_1_1_trimmed_s.fq)        :     193183
-    Total reverse unpaired reads (s_1_2_trimmed_s.fq)        :     322814
+    ========= pairfq version : 0.12 (completion time: Mon Jun  2 20:15:18 EDT 2014)
+    Total forward reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info.fastq)                   :   10722606
+    Total reverse reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info.fastq)                   :   10852237
+    Total forward paired reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info_p.fastq)          :   10529423
+    Total reverse paired reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info_p.fastq)          :   10529423
+    Total forward unpaired reads (Ann1238_GGCTAC_L004_R1_001_trimmed_info_s.fastq)        :     193183
+    Total reverse unpaired reads (Ann1238_GGCTAC_L004_R2_001_trimmed_info_s.fastq)        :     322814
     
-    Total paired reads                                       :   21058846
-    Total unpaired reads                                     :     515997
+    Total paired reads                                                                    :   21058846
+    Total unpaired reads                                                                  :     515997
