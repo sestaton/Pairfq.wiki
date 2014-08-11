@@ -34,3 +34,14 @@ Adding the `--stats` option (with or without the `--index` option) will print so
     
     Total paired reads                                       :   21058846
     Total unpaired reads                                     :     515997
+
+Starting in version 0.13, it is possible to find pairs from an interleaved file that has been trimmed. The command would be:
+
+    $ pairfq makepairs -i s_interl_trimmed.fq \
+    -fp s_1_1_trimmed_p.fq \
+    -rp s_1_2_trimmed_p.fq \
+    -fs s_1_1_trimmed_s.fq \
+    -rs s_1_2_trimmed_s.fq \
+    --stats
+
+Note the `--index` option is unavailable when pairing reads from an interleaved file. The reason is that only two reads will be kept in memory at a time, so that option is unnecessary for this use case.
