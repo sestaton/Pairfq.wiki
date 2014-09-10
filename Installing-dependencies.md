@@ -23,6 +23,6 @@ Or, you may have to install from source on Mac. To do so, download [BerkeleyDB 5
 
 ## Perl dependencies
 
-If [cpanminus](https://metacpan.org/pod/App::cpanminus) is used to install Pairfq from github, then the Perl dependencies will be installed automatically. If you have cloned the repo, or manually downloaded a release however, you will need to install the Perl dependencies yourself. If you run the Makefile.PL script and see a message about missing 'BerkeleyDB' for example, here is how you can install that module:
+If [cpanminus](https://metacpan.org/pod/App::cpanminus) is used to install Pairfq from github, then the Perl dependencies will be installed automatically. If you have cloned the repo, or manually downloaded a release however, you will need to install the Perl dependencies yourself. If you run the `Makefile.PL` script and see a message about missing 'BerkeleyDB' for example, here is how you can install that module:
 
     perl -MCPAN -e 'install BerkeleyDB'
