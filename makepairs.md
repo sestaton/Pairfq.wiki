@@ -17,7 +17,7 @@ Below are some rough benchmarks (with and without the `--index`) for `pairfq mak
     Command                                         Time (real)    RAM (RSS)
     pairfq_lite.pl makepairs ...                    10m49.513s     4.3G      
     pairfq makepairs ...                            9m32.055s      4.3G
-    pairfq makepairs ... --index                    1887m1.052s    12m
+    pairfq makepairs ... --index                    39m55.633s     17m
 
 These figures should be taken with caution, as they will vary depending on the machine and obviously, the amount of data being processed. It should be noted that given FASTA data, the above commands will use much less memory (and be faster).
 
