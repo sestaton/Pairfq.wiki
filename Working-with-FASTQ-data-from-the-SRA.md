@@ -24,3 +24,5 @@ The paired files can now be joined, if necessary for an analysis.
     -r s_1_trim_id_p.fastq.gz \
     -o s_trim_id_p_interleaved.fastq.gz \
     --compress gzip 
+
+The `--compress gzip` option in the above commands may be omitted, though it does save disk space to keep files compressed. You may optionally use `--compress bzip2` to use `bzip2` compression.
